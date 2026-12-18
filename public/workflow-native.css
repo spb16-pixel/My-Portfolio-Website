@@ -1,0 +1,14 @@
+#dialog-canvas:has(.native-workflow){display:block;min-height:0}
+.native-workflow{height:clamp(370px,66dvh,780px);position:relative;background:#1a1a1a;overflow:hidden}
+.native-workflow n8n-demo{position:relative;display:block;width:100%;height:100%;--n8n-workflow-min-height:clamp(370px,66dvh,780px);--n8n-iframe-border-radius:0px}
+.native-status{position:absolute;right:9px;bottom:8px;max-width:calc(100% - 130px);border-radius:8px;background:#1b191ce8;color:#eee1dd;padding:5px 8px;font-size:.75rem;pointer-events:none}
+@media(max-width:600px){.native-status{font-size:.68rem;bottom:5px;right:5px}}
+#workflow-dialog:has(.native-workflow){width:min(1800px,96vw);max-width:96vw;padding:clamp(8px,1.1vw,18px)}
+#workflow-dialog:has(.native-workflow) #dialog-canvas{height:auto}
+.native-workflow{height:min(73dvh,calc(96vw * .54),860px);min-height:0}
+.native-workflow n8n-demo{width:100%;height:100%;--n8n-workflow-min-height:min(73dvh,calc(96vw * .54),860px)}
+@media(max-width:600px){
+  .native-workflow{height:clamp(280px,52dvh,420px)}
+  .native-workflow n8n-demo{--n8n-workflow-min-height:clamp(280px,52dvh,420px)}
+}
+/* native-iframe-fill */ #dialog-canvas:has(.native-workflow){width:100%;display:block}.native-workflow{width:100%}.native-workflow n8n-demo{position:absolute;inset:0;display:block;width:100%;height:100%}

@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ignat’s portfolio of AI automations built with n8n, APIs and language models.">
+  <meta name="theme-color" content="#101113">
+  <title>Ignat | AI Automation Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="portfolio-projects.js?v=screenshots"></script>
+  <link rel="stylesheet" href="workflow-native.css?v=landscape2"><script defer src="workflow-native-complete.js"></script><script defer src="workflow-native.js?v=ready45"></script><script defer src="portfolio-app.js?v=email-text"></script>
+<script defer src="section-title-spacing.js?v=pair-2"></script>
+<style id="grid-and-light">body>main{position:relative;isolation:isolate}
+.depth-back{position:absolute;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.depth-back::before,.depth-back::after{content:"";position:absolute;inset:0}
+.depth-back::before,.depth-back::after{inset:auto -60% 48%;height:380px;background:linear-gradient(#9552d030 1px,transparent 1px),linear-gradient(90deg,#9552d030 1px,transparent 1px);background-size:45px 39px;transform:perspective(310px) rotateX(58deg);mask-image:radial-gradient(ellipse 39% 48%,black,transparent 98%)}
+.depth-back::after{bottom:11%;opacity:.65}
+.depth-back{background:radial-gradient(ellipse 32% 15% at 73% 27%,#9625f627,transparent 83%),radial-gradient(ellipse 31% 15% at 27% 28%,#9625f61f,transparent 82%),radial-gradient(ellipse 46% 18% at 40% 64%,#9625f630,transparent 86%)}
+:is(.about,.window,.project-card,.viewer){box-shadow:inset 0 1px 0 #c992fa65,0 0 0 1px #9e38f726,0 5px 23px #931ef62e,0 19px 32px #0009}
+.window{box-shadow:inset 0 1px 0 #c992fa71,0 0 0 1px #9e38f733,0 5px 17px #931ef633,0 15px 26px #000a}
+@media(max-width:600px){.depth-back::before,.depth-back::after{height:250px;inset-inline:-100%}}</style><style>
+.about.about-revised{position:relative;justify-content:flex-start;padding:clamp(17px,1.8vw,28px) clamp(18px,2.4vw,36px) clamp(17px,1.8vw,28px)}
+.about-revised .eyebrow{position:static}
+.about-revised h2{margin:clamp(8.5px,1vw,14px) 0 clamp(10px,1.1vw,17px)}
+.about.about-revised .about-copy p{font-family:Asar,Georgia,serif;font-size:clamp(.875rem,1.13vw,1.06rem);line-height:1.28;max-width:none;color:#f2eade}
+.about-revised .about-copy p+p{margin-top:.65em}
+@media(max-width:600px){.about.about-revised{padding:16px 21px;min-height:179px}.about-revised h2{margin:6px 0 9px}}
+</style><style>
+.masthead{letter-spacing:.135em} .masthead > span{font-size:.765em}
+.hero .identity > p{font-size:clamp(.9rem,1.71vw,1.548rem);margin-top:clamp(6px,.6666667vw,11.333333px)}
+@media(min-width:571px){.hero{padding-top:calc(clamp(42px,4.5vw,71px) - clamp(16px,2.7vw,46px))}}
+@media(max-width:570px){.hero{padding-top:43px}}
+</style><style>
+.hero-grid .cta{font-size:clamp(.85rem,1.3175vw,1.241rem);padding:clamp(11.9px,1.173vw,18.7px) clamp(18.7px,2.38vw,37.4px);gap:11.9px;border-radius:16.15px}
+@media(min-width:1051px){
+  .hero{padding-bottom:15px} .hero-grid .cta{margin-top:calc(clamp(20px,2vw,32px) + 2 * clamp(2.1px,.207vw,3.3px) + clamp(2.77px,.268vw,4.025px))}
+  .hero-grid{margin-top:calc(clamp(26px,3vw,46px) - clamp(40px,3.8vw,72px))}
+  .hero-grid>.about{position:relative;left:clamp(16px,1.65vw,32px)}
+}
+</style><style>
+@media(min-width:1051px){
+  .hero{padding-bottom:calc(15px + var(--hero-underfold,0px))}
+  .hero-grid{margin-top:calc(clamp(26px,3vw,46px) - clamp(40px,3.8vw,72px) + var(--hero-lower,0px))}
+}
+</style><style>
+@media(min-width:1051px){
+ .hero-grid .cta{position:relative;top:-18px;left:28.5%;margin-left:0;transform:translateX(-50%)}
+ .hero-grid .cta:hover{transform:translate(-50%,-2px)}
+}
+</style><style id="role-spark-spacing">
+.hero .identity > p{font-size:clamp(.81rem,1.539vw,1.3932rem);line-height:clamp(17px,2.01vw,29px)}
+.hero .identity::after{top:-6.75px}
+.hero .identity .spark{bottom:6.75px}
+</style><style id="contact-email-text">.contacts .email-text{color:var(--cream);user-select:text;-webkit-user-select:text;cursor:text;overflow-wrap:anywhere}</style><style id="workflow-screenshots">
+.stack>.window .hero-shot{position:absolute;inset:16% 0 0;width:100%;height:84%;display:block;object-fit:cover;object-position:center;background:#19191c;border-radius:0}
+.stack>.window.win-3 .hero-shot{object-position:center 22%}
+:is(.canvas,.mini-canvas,.dialog-canvas)>.preview-image{border-radius:inherit}
+</style></head>
+<body>
+<a class="skip" href="#workflows">Skip to workflows</a>
+<svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <filter id="orange-ink" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  4.2 -1.7 -5 0 -.49" result="beam"/>
+      <feGaussianBlur in="beam" stdDeviation="3" result="bloom"/>
+      <feMerge><feMergeNode in="bloom"/><feMergeNode in="beam"/></feMerge>
+    </filter>
+    <linearGradient id="fire" x2="1" y2="1">
+      <stop stop-color="#860aec" stop-opacity="0"/>
+      <stop offset=".23" stop-color="#9326f6"/>
+      <stop offset=".48" stop-color="#b672f9"/>
+      <stop offset=".69" stop-color="#921ff6"/>
+      <stop offset=".92" stop-color="#8e12f5" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8e12f5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lightFace" x2=".82" y2=".23">
+      <stop stop-color="#870aee" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#8e14f5" stop-opacity=".83"/>
+      <stop offset=".58" stop-color="#8f1ef6"/>
+      <stop offset=".88" stop-color="#8d12f5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8a0af5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ambient" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="soft" x="-25%" y="-50%" width="150%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+    <symbol id="ribbon" viewBox="0 0 1200 650">
+      <path d="M22 627 C177 583 317 497 424 419 S596 328 696 297 S921 217 1185 29" fill="none" stroke="#8b0cf5" stroke-width="26" opacity=".8" filter="url(#ambient)"/>
+      <path d="M22 627 C177 583 317 497 424 419 S596 328 696 297 S921 217 1185 29 C1010 196 861 243 728 275 C557 316 535 329 420 398 C309 465 185 555 22 627Z" fill="url(#lightFace)" opacity=".74" filter="url(#soft)"/>
+      <path d="M22 627 C177 583 317 497 424 419 S596 328 696 297 S921 217 1185 29" fill="none" stroke="url(#fire)" stroke-width="4" filter="url(#soft)"/>
+      <path d="M22 627 C177 583 317 497 424 419 S596 328 696 297 S921 217 1185 29" fill="none" stroke="url(#fire)" stroke-width="1.45"/>
+    </symbol>
+    <linearGradient id="beam-colors"><stop stop-color="#8b0cf5" stop-opacity=".05"/><stop offset=".18" stop-color="#9f41f7"/><stop offset=".49" stop-color="#c28afa"/><stop offset=".74" stop-color="#9529f6"/><stop offset="1" stop-color="#8d14f5" stop-opacity=".05"/></linearGradient><linearGradient id="card-color" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#8c12f5" stop-opacity="0"/><stop offset=".38" stop-color="#8a0af4" stop-opacity=".30"/><stop offset=".79" stop-color="#8b10f5"/><stop offset="1" stop-color="#932bf6"/></linearGradient><filter id="card-soft" x="-14%" y="-50%" width="128%" height="200%"><feGaussianBlur stdDeviation="9"/></filter><symbol id="card-art" viewBox="0 0 420 230"><path d="M-25 225 C98 245 228 177 323 125 S400 95 454 61 V258H-25Z" fill="url(#card-color)"/><path d="M-25 234 C103 245 226 184 323 132 S400 104 454 69 V260H-25Z" fill="url(#card-color)"/><path d="M19 226 C118 227 225 178 324 128 S394 102 441 74" fill="none" stroke="#9123f6" stroke-width="1.2" opacity=".64"/></symbol><symbol id="graph"  viewBox="0 0 330 92">
+      <path d="M30 54H138C161 54 165 44 175 39H295" fill="none" stroke="#7742a4" stroke-width="1.5"/>
+      <g fill="#282527" stroke="#5c3e76" stroke-width="1.25"><rect x="15" y="43" width="27" height="22" rx="5"/><rect x="132" y="43" width="27" height="22" rx="5"/><rect x="282" y="28" width="27" height="22" rx="5"/></g>
+    </symbol>
+  </defs>
+</svg>
+<header class="wrap masthead"><span>Portfolio</span></header>
+<main><div class="depth-back" aria-hidden="true"></div>
+<svg class="continuous-light" viewBox="0 0 1440 2180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><path id="continuous-beam" d="M-65 2130 C97 2070 218 1883 388 1742 C500 1649 472 1494 532 1347 C603 1172 671 1036 754 889 C845 733 959 601 1058 501 C1173 385 1325 349 1452 186"/><linearGradient id="continuous-color" gradientUnits="userSpaceOnUse" x1="0" x2="1440" y1="2180" y2="200"><stop stop-color="#8a0af4" stop-opacity=".18"/><stop offset=".13" stop-color="#a95af8"/><stop offset=".32" stop-color="#9121f6"/><stop offset=".52" stop-color="#9b3af7"/><stop offset=".69" stop-color="#c896fb"/><stop offset=".86" stop-color="#972ff6"/><stop offset="1" stop-color="#8e14f5" stop-opacity=".08"/></linearGradient><filter id="continuous-wide" x="-14%" y="-8%" width="128%" height="116%"><feGaussianBlur stdDeviation="13"/></filter><filter id="continuous-soft" x="-14%" y="-8%" width="128%" height="116%"><feGaussianBlur stdDeviation="4.5"/></filter></defs><g fill="none" stroke-linecap="round"><use href="#continuous-beam" stroke="#890af2" stroke-width="42" opacity=".66" transform="translate(-10 -7)" filter="url(#continuous-wide)"/><use href="#continuous-beam" stroke="#8d11f5" stroke-width="18" opacity=".86" transform="translate(-6 -5)" filter="url(#continuous-soft)"/><use href="#continuous-beam" stroke="#8e17f5" stroke-width="6" opacity=".95" filter="url(#continuous-soft)"/><use href="#continuous-beam" stroke="url(#continuous-color)" stroke-width="1.6"/></g></svg>
+<section class="hero wrap" id="intro" aria-labelledby="name">
+  <svg class="light hero-ribbon" viewBox="0 0 1200 650" preserveAspectRatio="none" aria-hidden="true"><use href="#ribbon"/></svg>
+  <svg class="section-beam beam-intro" viewBox="0 0 1440 800" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><path id="beam-intro-path" d="M-36 785 C172 754 340 664 492 550 C602 468 688 433 788 399 C916 355 1016 277 1126 193 C1256 95 1384 -10 1501 -73"/><linearGradient id="intro-beam-colors" gradientUnits="userSpaceOnUse" x1="0" x2="1440"><stop stop-color="#9835f7"/><stop offset=".31" stop-color="#ab5cf8"/><stop offset=".61" stop-color="#bb7dfa"/><stop offset="1" stop-color="#a54ff8"/></linearGradient></defs><g fill="none" stroke-linecap="round"><use href="#beam-intro-path" stroke="#8a0af3" stroke-width="26" opacity=".70" transform="translate(-8 -7)" filter="url(#continuous-wide)"/><use href="#beam-intro-path" stroke="#8e15f5" stroke-width="12" opacity=".88" transform="translate(-4 -3)" filter="url(#continuous-soft)"/><use href="#beam-intro-path" stroke="url(#intro-beam-colors)" stroke-width="4" filter="url(#continuous-soft)"/><use href="#beam-intro-path" stroke="url(#intro-beam-colors)" stroke-width="1.5"/></g></svg>
+  <div class="identity">
+    <h1 id="name"><span class="initial">I</span>GNAT</h1>
+    <p>AI Automation Engineer</p><span class="spark" aria-hidden="true"></span>
+  </div>
+  <div class="hero-grid">
+    <article class="about framed about-revised">
+      <p class="eyebrow">About me</p>
+      <h2>I build AI<br> automations</h2>
+      <div class="about-copy"><p>I’m an AI automation developer. I build n8n workflows and AI agents that save time on repetitive tasks, from extracting structured data from PDFs to filtering job listings and drafting personalized application messages. I work with OpenAI, Gemini, REST APIs, and webhooks, and use WeWeb and Supabase to turn workflows into apps. I enjoy taking a manual process and building a tool that’s easy to use and maintain.</p></div>
+    </article>
+    <div class="showcase">
+      <div class="stack" aria-hidden="true">
+        <div class="mock-stack"></div>
+        <div class="window win-1"><i></i><img class="hero-shot" src="assets/customer-support.png" alt="" decoding="async"></div>
+        <div class="window win-2"><i></i><img class="hero-shot" src="assets/ai-accountant.png" alt="" decoding="async"></div>
+        <div class="window win-3"><i></i><img class="hero-shot" src="assets/porsche-assistant.png" alt="" decoding="async"></div>
+        <div class="window win-4"><i></i><img class="hero-shot" src="assets/job-outreach.png" alt="" decoding="async"></div>
+      </div>
+      <a class="cta" href="#workflows">View my work <span aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
+<div class="lower">
+  <svg class="light lower-ribbon" viewBox="0 0 1200 650" preserveAspectRatio="none" aria-hidden="true"><use href="#ribbon"/></svg>
+  <svg class="light echo-ribbon" viewBox="0 0 1200 650" preserveAspectRatio="none" aria-hidden="true"><use href="#ribbon"/></svg>
+  <section class="workflows wrap" id="workflows" aria-labelledby="workflows-title">
+    <svg class="section-beam beam-work" viewBox="0 0 1440 760" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><path id="beam-work-path" d="M-46 690 C143 663 287 600 441 500 S623 352 768 287 S932 160 1068 87 C1160 38 1268 20 1320 -65 S1381 -204 1470 -228"/></defs><g fill="none" stroke-linecap="round"><use href="#beam-work-path" stroke="#8a0af3" stroke-width="26" opacity=".70" transform="translate(-8 -7)" filter="url(#continuous-wide)"/><use href="#beam-work-path" stroke="#8e15f5" stroke-width="12" opacity=".88" transform="translate(-4 -3)" filter="url(#continuous-soft)"/><use href="#beam-work-path" stroke="#ab5cf8" stroke-width="4" filter="url(#continuous-soft)"/><use href="#beam-work-path" stroke="#ab5cf8" stroke-width="1.5"/></g></svg>
+    <h2 class="section-title" id="workflows-title" tabindex="-1">Workflows</h2>
+    <p class="workflows-note">Four selected n8n workflow demos.</p>
+    <div class="project-grid">
+      <div class="project-list" id="project-list" role="group" aria-label="Other workflows"></div>
+      <article class="viewer framed" aria-labelledby="project-title" id="project-viewer">
+        <div class="viewer-head"><h3 id="project-title">01</h3><button class="expand" id="expand" type="button" aria-label="Expand workflow preview" title="Expand workflow preview"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6 18 18 6m-8 0h8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        <div class="canvas" id="canvas"></div>
+      </article>
+    </div>
+    <p id="project-status" class="sr" role="status"></p>
+    <noscript><p>Enable JavaScript to switch between workflow previews.</p></noscript>
+  </section>
+  <section class="contacts wrap" id="contacts" aria-labelledby="contacts-title">
+    <svg class="section-beam beam-contact" viewBox="0 0 1440 480" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><path id="beam-contact-path" d="M-44 469 C142 425 230 345 365 284 S520 183 670 141 S895 101 1030 46 C1150 -3 1226 -108 1336 -146 S1438 -166 1515 -191"/></defs><g fill="none" stroke-linecap="round"><use href="#beam-contact-path" stroke="#8a0af3" stroke-width="26" opacity=".70" transform="translate(-8 -7)" filter="url(#continuous-wide)"/><use href="#beam-contact-path" stroke="#8e15f5" stroke-width="12" opacity=".88" transform="translate(-4 -3)" filter="url(#continuous-soft)"/><use href="#beam-contact-path" stroke="url(#intro-beam-colors)" stroke-width="4" filter="url(#continuous-soft)"/><use href="#beam-contact-path" stroke="url(#intro-beam-colors)" stroke-width="1.5"/></g></svg>
+    <h2 class="section-title" id="contacts-title">Contacts</h2>
+    <dl id="contact-list">
+      <div><dt>Email</dt><dd data-contact="email"><span class="email-text">ignatchaley08@gmail.com</span></dd></div>
+      <div><dt>LinkedIn</dt><dd data-contact="linkedin"><a href="https://www.linkedin.com/in/ignat-chaley-603b71444/" target="_blank" rel="noopener noreferrer">LinkedIn profile<span aria-hidden="true">&#8599;</span></a></dd></div>
+    </dl>
+  </section>
+</div>
+</main>
+<dialog id="workflow-dialog" aria-labelledby="dialog-title">
+  <div class="viewer-head"><h2 id="dialog-title">Workflow preview</h2><button class="expand" id="close-preview" aria-label="Close preview" autofocus>×</button></div>
+  <div class="canvas" id="dialog-canvas"></div>
+</dialog>
+<script>
+(() => {
+  const path = document.getElementById('beam-intro-path');
+  if (!path) return;
+  const baseline = path.getAttribute('d');
+  const svg = path.closest('svg');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, frame = 0, last = 0, elapsed = 0;
+  const length = path.getTotalLength();
+  const segments = 48;
+  const samples = Array.from({length: segments + 1}, (_, i) =>
+    path.getPointAtLength(length * i / segments));
+  const f = n => n.toFixed(2);
+  function paint(time) {
+    elapsed += last ? Math.min(time - last, 45) : 0;
+    last = time;
+    const phase = elapsed * Math.PI * 2 * 0.595 / 5500;
+    const points = samples.map((p, i) => {
+      if (i === 0 || i === segments) return p;
+      const u = i / segments;
+      const left = Math.min(1, u / 0.13);
+      const right = Math.min(1, (1 - u) / 0.17);
+      const envelope = left * left * (3 - 2 * left) *
+        right * right * right * (10 + right * (-15 + 6 * right));
+      const amplitude = 1.2 * (28 + 22 * Math.exp(-((u - 0.83) ** 2) / 0.023));
+      return { x: p.x, y: p.y + envelope * amplitude * Math.sin(2 * Math.PI * 2.35 * u + phase) };
+    });
+    let d = 'M' + f(points[0].x) + ' ' + f(points[0].y);
+    for (let i = 0; i < segments; i++) {
+      const prev = points[Math.max(0, i - 1)], a = points[i];
+      const b = points[i + 1], next = points[Math.min(segments, i + 2)];
+      d += ' C' + f(a.x + (b.x-prev.x)/6) + ' ' + f(a.y + (b.y-prev.y)/6) + ' ' +
+        f(b.x - (next.x-a.x)/6) + ' ' + f(b.y - (next.y-a.y)/6) + ' ' + f(b.x) + ' ' + f(b.y);
+    }
+    path.setAttribute('d', d);
+    frame = requestAnimationFrame(paint);
+  }
+  function update() {
+    if (motion.matches || !visible || document.hidden) {
+      cancelAnimationFrame(frame); frame = 0; last = 0;
+      if (motion.matches) { elapsed = 0; path.setAttribute('d', baseline); }
+    } else if (!frame) {
+      frame = requestAnimationFrame(paint);
+    }
+  }
+  new IntersectionObserver(([entry]) => {visible = entry.isIntersecting; update();}).observe(svg);
+  motion.addEventListener('change', update);
+  document.addEventListener('visibilitychange', update);
+})();
+</script>
+<script>
+for (const id of ['beam-work-path', 'beam-contact-path']) (() => {
+  const path = document.getElementById(id);
+  if (!path) return;
+  const baseline = path.getAttribute('d');
+  const svg = path.closest('svg');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, frame = 0, last = 0, elapsed = 0;
+  const length = path.getTotalLength();
+  const segments = 48;
+  const samples = Array.from({length: segments + 1}, (_, i) =>
+    path.getPointAtLength(length * i / segments));
+  const f = n => n.toFixed(2);
+  function paint(time) {
+    elapsed += last ? Math.min(time - last, 45) : 0;
+    last = time;
+    const phase = elapsed * Math.PI * 2 * 0.595 / 5500;
+    const points = samples.map((p, i) => {
+      if (i === 0 || i === segments) return p;
+      const u = i / segments;
+      const left = Math.min(1, u / 0.13);
+      const right = Math.min(1, (1 - u) / 0.17);
+      const envelope = left * left * (3 - 2 * left) *
+        right * right * right * (10 + right * (-15 + 6 * right));
+      const amplitude = (id === 'beam-work-path' ? 0.8 : 1) * 1.2 * (28 + 22 * Math.exp(-((u - 0.83) ** 2) / 0.023));
+      return { x: p.x, y: p.y + envelope * amplitude * Math.sin(2 * Math.PI * 2.35 * u + phase) };
+    });
+    let d = 'M' + f(points[0].x) + ' ' + f(points[0].y);
+    for (let i = 0; i < segments; i++) {
+      const prev = points[Math.max(0, i - 1)], a = points[i];
+      const b = points[i + 1], next = points[Math.min(segments, i + 2)];
+      d += ' C' + f(a.x + (b.x-prev.x)/6) + ' ' + f(a.y + (b.y-prev.y)/6) + ' ' +
+        f(b.x - (next.x-a.x)/6) + ' ' + f(b.y - (next.y-a.y)/6) + ' ' + f(b.x) + ' ' + f(b.y);
+    }
+    path.setAttribute('d', d);
+    frame = requestAnimationFrame(paint);
+  }
+  function update() {
+    if (motion.matches || !visible || document.hidden) {
+      cancelAnimationFrame(frame); frame = 0; last = 0;
+      if (motion.matches) { elapsed = 0; path.setAttribute('d', baseline); }
+    } else if (!frame) {
+      frame = requestAnimationFrame(paint);
+    }
+  }
+  new IntersectionObserver(([entry]) => {visible = entry.isIntersecting; update();}).observe(svg);
+  motion.addEventListener('change', update);
+  document.addEventListener('visibilitychange', update);
+})();
+</script>
+<script>
+(() => {
+  const hero=document.querySelector('.hero'), grid=hero?.querySelector('.hero-grid');
+  if(!grid)return;
+  const wide=matchMedia('(min-width:1051px)');
+  function align(){
+    hero.style.removeProperty('--hero-lower');
+    hero.style.removeProperty('--hero-underfold');
+    if(!wide.matches)return;
+    const edge=grid.getBoundingClientRect().bottom+scrollY;
+    const gap=document.documentElement.clientHeight-edge;
+    const down=gap>0?Math.min(32,gap/2):0;
+    hero.style.setProperty('--hero-lower',down+'px');
+    if(gap>0&&gap<110)hero.style.setProperty('--hero-underfold',Math.max(0,gap-down-9)+'px');
+  }
+  align();
+  document.fonts.ready.then(align);
+  addEventListener('resize',align,{passive:true});
+})();
+</script></body>
+</html>
